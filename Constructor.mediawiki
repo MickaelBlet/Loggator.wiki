@@ -1,8 +1,8 @@
 __NOTOC__
 == Default ==
-```cpp
+<source lang="cpp">
 Loggator(void)
-```
+</source>
 Create Loggator with:
 {|
 |name
@@ -16,9 +16,9 @@ Create Loggator with:
 |}
 
 == Only Filter ==
-```cpp
+<source lang="cpp">
 Loggator(int filter)
-```
+</source>
 Create Loggator with:
 {|
 |name
@@ -33,9 +33,9 @@ Create Loggator with:
 
 == Out Stream ==
 ''<nowiki>[optionnal: filter]</nowiki>''
-```cpp
+<source lang="cpp">
 Loggator(std::ostream &oStream, int filter = eFilterLog::ALL)
-```
+</source>
 Create Loggator with:
 {|
 |name
@@ -50,9 +50,9 @@ Create Loggator with:
 
 == Named ==
 ''<nowiki>[optionnal: outStream, filter]</nowiki>''
-```cpp
+<source lang="cpp">
 Loggator(const std::string &name, std::ostream &oStream = std::cerr, int filter = eFilterLog::ALL)
-```
+</source>
 Create Loggator with:
 {|
 |name
@@ -67,9 +67,9 @@ Create Loggator with:
 
 == Named and FileStream ==
 ''<nowiki>[optionnal: openMode, filter]</nowiki>''
-```cpp
+<source lang="cpp">
 Loggator(const std::string &name, const std::string &path, std::ofstream::openmode openMode = std::ofstream::app, int filter = eFilterLog::ALL)
-```
+</source>
 Create Loggator with:
 {|
 |name
@@ -82,3 +82,4 @@ Create Loggator with:
 |filter
 |<code>param: filter</code>
 |}
+

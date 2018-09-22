@@ -1,1 +1,0 @@
-[Default](MickaelBlet/Loggator/wiki/Constructor)

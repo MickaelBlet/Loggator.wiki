@@ -77,9 +77,8 @@ Create Loggator with:
 |-
 |outStream
 |fileStream of <code>param: path</code>
-|If open fail: <code>std::cerr</code>
+|If open '''fail''': <code>std::cerr</code>
 |-
 |filter
 |<code>param: filter</code>
 |}
-

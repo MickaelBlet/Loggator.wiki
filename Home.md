@@ -1,3 +1,3 @@
 Welcome to the Loggator wiki!
 
-[Constructor](/wiki/Constructor)
+[Constructor](/MickaelBlet/Loggator/wiki/Constructor)

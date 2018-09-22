@@ -1,3 +1,6 @@
 {| align="center"
-|Loggator
+|logger
+|cpp
+|threadsafe
+|header-only
 |}

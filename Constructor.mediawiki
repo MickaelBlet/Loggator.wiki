@@ -6,13 +6,13 @@ Loggator(void)
 Create Loggator with:
 {|
 |name
-|empty
+|<code>""</code>
 |-
 |outStream
-|std::cerr
+|<code>std::cerr</code>
 |-
 |filter
-|eFilterLog::ALL
+|<code>eFilterLog::ALL</code>
 |}
 
 == Only Filter ==
@@ -22,10 +22,10 @@ Loggator(int filter)
 Create Loggator with:
 {|
 |name
-|empty
+|<code>""</code>
 |-
 |outStream
-|std::cerr
+|<code>std::cerr</code>
 |-
 |filter
 |<code>param: filter</code>
@@ -39,7 +39,7 @@ Loggator(std::ostream &oStream, int filter = eFilterLog::ALL)
 Create Loggator with:
 {|
 |name
-|empty
+|<code>""</code>
 |-
 |outStream
 |<code>param: oStream</code>
@@ -76,7 +76,8 @@ Create Loggator with:
 |<code>param: name</code>
 |-
 |outStream
-|<span style:"color: red;">if error at open file: std::cerr</span>
+|fileStream of <code>param: path</code>
+|If open fail: <code>std::cerr</code>
 |-
 |filter
 |<code>param: filter</code>

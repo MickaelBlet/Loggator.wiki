@@ -1,17 +1,17 @@
 __NOTOC__
-== getInstance ==
+=== getInstance ===
 Get Loggator reference from name
 <source lang="cpp">
 static Loggator &getInstance(const std::string &name)
 </source>
-
-== isMute ==
+----
+=== isMute ===
 Check if Loggator is Mute
 <source lang="cpp">
 bool            isMute(void) const
 </source>
-
-== isOpen ==
+----
+=== isOpen ===
 Check if fileStream of Loggator is open
 <source lang="cpp">
 bool            isOpen(void) const

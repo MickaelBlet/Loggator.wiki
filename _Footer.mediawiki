@@ -1,6 +1,0 @@
-{| align="center"
-|logger
-|cpp
-|threadsafe
-|header-only
-|}
